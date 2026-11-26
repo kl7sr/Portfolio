@@ -761,6 +761,102 @@ h1 {
     color: #F5D77F;
 }
 
+/* Ligne de Crête Hiking Widget */
+.bg-gradient-hikes {
+    background: radial-gradient(circle at 50% 35%, #231842 0%, #14111F 60%, #0B0A10 100%) !important;
+    border-bottom: 2px solid #5B0AEF !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.hikes-badge {
+    font-size: 1.15rem;
+    color: #9E7BFF;
+    filter: drop-shadow(0 0 8px rgba(91, 10, 239, 0.7));
+    transition: transform 0.35s ease, color 0.35s ease;
+}
+
+.project-card:hover .hikes-badge {
+    transform: translateY(-3px) scale(1.18);
+    color: #FFFFFF;
+}
+
+.hikes-glow {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #F7F7FA;
+    letter-spacing: -0.5px;
+    transition: transform 0.35s ease, text-shadow 0.35s ease;
+}
+
+.project-card:hover .hikes-glow {
+    transform: scale(1.06);
+    text-shadow: 0 0 22px rgba(91, 10, 239, 0.75);
+}
+
+.hikes-tagline {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #B499FF;
+    font-weight: 600;
+    font-family: var(--font-heading);
+    transition: letter-spacing 0.3s ease;
+}
+
+.project-card:hover .hikes-tagline {
+    letter-spacing: 2.8px;
+}
+
+/* Midea Birkhadem E-Commerce Widget */
+.bg-gradient-midea {
+    background: radial-gradient(circle at 50% 35%, #0D3559 0%, #081F36 60%, #04111F 100%) !important;
+    border-bottom: 2px solid #0092D0 !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.midea-badge {
+    font-size: 1.1rem;
+    color: #38BDF8;
+    filter: drop-shadow(0 0 8px rgba(0, 146, 208, 0.65));
+    transition: transform 0.35s ease, color 0.35s ease;
+}
+
+.project-card:hover .midea-badge {
+    transform: scale(1.2);
+    color: #FFFFFF;
+}
+
+.midea-glow {
+    font-family: var(--font-heading);
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+    transition: transform 0.35s ease, text-shadow 0.35s ease;
+}
+
+.project-card:hover .midea-glow {
+    transform: scale(1.07);
+    text-shadow: 0 0 22px rgba(0, 146, 208, 0.8);
+}
+
+.midea-tagline {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #38BDF8;
+    font-weight: 600;
+    font-family: var(--font-heading);
+    transition: letter-spacing 0.3s ease;
+}
+
+.project-card:hover .midea-tagline {
+    letter-spacing: 2.8px;
+}
+
 .project-card:hover .fa-utensils {
     color: #C8963E !important;
     filter: drop-shadow(0 0 15px rgba(200, 150, 62, 0.7));
