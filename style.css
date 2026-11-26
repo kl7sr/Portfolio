@@ -777,19 +777,17 @@ h1 {
 
 /* Midea Birkhadem Widget */
 .bg-gradient-midea {
-    background: #FFFFFF !important;
+    background: linear-gradient(135deg, #0D3559 0%, #071A2E 100%) !important;
     border-bottom: 2px solid #0092D0 !important;
-}
-
-.bg-gradient-midea .overlay {
-    display: none;
 }
 
 .midea-card-logo {
     position: relative;
     z-index: 2;
+    width: 175px;
+    height: auto;
     max-width: 68%;
-    max-height: 70%;
+    max-height: 72%;
     object-fit: contain;
     transition: transform 0.3s ease;
 }
