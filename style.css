@@ -775,6 +775,38 @@ h1 {
     color: #FFFFFF;
 }
 
+/* Anfaya Boutique Widget */
+.bg-gradient-anfaya {
+    background: linear-gradient(135deg, #FAF8F5 0%, #F6DDE0 100%);
+}
+
+.anfaya-wordmark {
+    position: relative;
+    z-index: 2;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.4rem, 3.2vw, 2rem);
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    margin-right: -0.18em;
+    text-align: center;
+    color: #1A1A1A;
+    transition: transform 0.4s ease;
+}
+
+.anfaya-wordmark span {
+    display: block;
+    margin-top: 6px;
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #8A6420;
+}
+
+.project-card:hover .anfaya-wordmark {
+    transform: scale(1.06);
+}
+
 /* Midea Birkhadem Widget */
 .bg-gradient-midea {
     background: linear-gradient(135deg, #0D3559 0%, #071A2E 100%) !important;
