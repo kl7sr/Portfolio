@@ -780,30 +780,17 @@ h1 {
     background: linear-gradient(135deg, #FAF8F5 0%, #F6DDE0 100%);
 }
 
-.anfaya-wordmark {
+.anfaya-card-logo {
     position: relative;
     z-index: 2;
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(1.4rem, 3.2vw, 2rem);
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    margin-right: -0.18em;
-    text-align: center;
-    color: #1A1A1A;
-    transition: transform 0.4s ease;
+    width: auto;
+    height: 88%;
+    max-width: 90%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
 }
 
-.anfaya-wordmark span {
-    display: block;
-    margin-top: 6px;
-    font-family: 'IBM Plex Sans', sans-serif;
-    font-size: 0.75rem;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: #8A6420;
-}
-
-.project-card:hover .anfaya-wordmark {
+.project-card:hover .anfaya-card-logo {
     transform: scale(1.06);
 }
 
